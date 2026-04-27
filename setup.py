@@ -81,8 +81,8 @@ setup(name='cbpi4',
           'cbpi4gui',
           'importlib_metadata',
           'distro>=1.8.0',
-          'numpy==2.4.4',
-          'pandas==3.0.2'] + board_reqs + (
+          'numpy<2.0.0',
+          'pandas<3.0.0'] + board_reqs + (
           ['systemd-python'] if localsystem == "Linux" else [] ),
 
         dependency_links=[
